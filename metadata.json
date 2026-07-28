@@ -1,0 +1,5 @@
+{
+  "name": "CityFlow ML Dashboard",
+  "description": "A high-performance analytics dashboard for public transport demand prediction, featuring automated ML code debugging and data visualization.",
+  "requestFramePermissions": []
+}
