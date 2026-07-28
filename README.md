@@ -244,10 +244,3 @@ This project is licensed under the MIT License.
 
 ---
 
-# ⭐ Support
-
-If you found this project useful, please give it a ⭐ on GitHub.
-
----
-
-## Thank You for Visiting CityFlow ML Dashboard! 🚦
